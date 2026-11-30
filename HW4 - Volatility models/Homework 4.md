@@ -54,5 +54,5 @@ For each strategy, calculate the **12-month, 5% Value at Risk (VaR)** under the 
 1. In one table, report the July 1999 VaR, the July 2001 VaR, and the change (July 2001 minus July 1999) for each strategy and model. Label the units and use the same VaR sign convention throughout.
 2. Use your table to identify and explain the patterns you see across models, dates, and strategies.
    - How does GARCH VaR differ from constant-volatility VaR at each date? How do the models' volatility assumptions help explain those differences?
-   - How does VaR change from July 1999 to July 2001? Where is the change larger under GARCH, and why might GARCH respond more strongly to the returns added between the two dates?
-   - How does Combo's VaR compare with UMD's and HML's across both models and dates? How does diversification help explain what you see?
+   - How does VaR change from July 1999 to July 2001? Where is the change larger under GARCH, and what might explain that?
+   - How does Combo's VaR compare with UMD's and HML's across both models and dates?
